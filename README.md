@@ -44,6 +44,11 @@ Product feedback I've filed on open source tools I use, mostly about human appro
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/issues/6248) | Docs request: a testing recipe for tools that need approval, with working tests |
 | [MLflow](https://github.com/mlflow/mlflow/issues/28239) | Docs fix: the regression testing quickstart fails on a missing fixture |
 | [Blnk](https://github.com/blnkfinance/blnk/issues/451) | Feature request: return unmatched records from the reconciliation API |
+| [Arize Phoenix](https://github.com/Arize-ai/phoenix/issues/18298) | Enhancement: document how to record approve, edit or reject on agent tool calls |
+| [Hyperswitch](https://github.com/juspay/hyperswitch/discussions/15446) | Idea: fix contradicting decline code docs (some declines listed as both retryable and not) |
+| [promptfoo](https://github.com/promptfoo/promptfoo/issues/12710) | Feature request: document the Human Eval export for human labelling workflows |
+| [Backstage](https://github.com/backstage/backstage/issues/37206) | Docs: a getting started page on finding who owns something and how to reach them |
+| [Backstage](https://github.com/backstage/backstage/issues/37207) | Docs: broken "request a feature" link in five docs pages |
 
 ### How I work
 
