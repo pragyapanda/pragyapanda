@@ -33,6 +33,18 @@ Concept prototypes based on products I led. Rebuilt from scratch with invented d
 | [prototype-first-kit](https://github.com/pragyapanda/prototype-first-kit) | Template repo: problem statement to clickable prototype and user test script in one afternoon |
 | [llm-feature-evals](https://github.com/pragyapanda/llm-feature-evals) | Eval suite that gates an LLM feature in CI on quality, cost and latency |
 
+### Contributing upstream
+
+Product feedback I've filed on open source tools I use, mostly about human approval and evals for AI agents.
+
+| Project | Contribution |
+|---|---|
+| [Langfuse](https://github.com/orgs/langfuse/discussions/21114) | Idea: a docs pattern for recording human approval decisions on agent traces |
+| [OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/issues/95#issuecomment-7246053305) | Added the "approved after edit" case to the tool approval conventions discussion |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/issues/6248) | Docs request: a testing recipe for tools that need approval, with working tests |
+| [MLflow](https://github.com/mlflow/mlflow/issues/28239) | Docs fix: the regression testing quickstart fails on a missing fixture |
+| [Blnk](https://github.com/blnkfinance/blnk/issues/451) | Feature request: return unmatched records from the reconciliation API |
+
 ### How I work
 
 Prototype first, evidence over opinion, and every PASS must be observed. I build with [Claude Code](https://claude.com/claude-code).
