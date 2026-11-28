@@ -32,6 +32,7 @@ Concept prototypes based on products I led. Rebuilt from scratch with invented d
 | [client-ops](https://github.com/pragyapanda/client-ops) | Claude Code plugin: meeting transcripts to tickets, weekly client updates, UAT reports where every PASS needs evidence |
 | [prototype-first-kit](https://github.com/pragyapanda/prototype-first-kit) | Template repo: problem statement to clickable prototype and user test script in one afternoon |
 | [llm-feature-evals](https://github.com/pragyapanda/llm-feature-evals) | Eval suite that gates an LLM feature in CI on quality, cost and latency |
+| [lakehouse-credit-risk](https://github.com/pragyapanda/lakehouse-credit-risk) | Databricks lakehouse for B2B credit: exposure, aging and a late payment model with MLflow, Unity Catalog, SQL and Genie (synthetic data) |
 
 ### Contributing upstream
 
