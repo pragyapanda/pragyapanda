@@ -14,11 +14,24 @@ Product manager who ships AI and fintech products from discovery to live. I prot
 | [Launching a payment app and gateway in the US](https://pragya-panda.pages.dev/work/us-payments/) | Transit payments |
 | [Building MoodFill on my own](https://pragya-panda.pages.dev/work/moodfill/) | Side project, live at moodfill.com |
 
-### Open source
+### Prototypes you can click
+
+Concept prototypes based on products I led. Rebuilt from scratch with invented data; the originals are private.
+
+| Prototype | What to try | Live |
+|---|---|---|
+| [agent-autonomy-prototype](https://github.com/pragyapanda/agent-autonomy-prototype) | AI agents earn autonomy per workflow on their track record. Approve a draft, promote a workflow, report a mistake and watch it drop a level | [demo](https://pragyapanda.github.io/agent-autonomy-prototype/) |
+| [credit-decision-prototype](https://github.com/pragyapanda/credit-decision-prototype) | Explainable credit limits: every rule shows its effect, big limits need a second approver | [demo](https://pragyapanda.github.io/credit-decision-prototype/) |
+| [onboarding-journey-prototype](https://github.com/pragyapanda/onboarding-journey-prototype) | Guided codebase onboarding for new engineers, and where they get stuck for the team lead | [demo](https://pragyapanda.github.io/onboarding-journey-prototype/) |
+| [transit-pay-prototype](https://github.com/pragyapanda/transit-pay-prototype) | Rider app with fare capping and payment recovery, plus the agency's gateway console | [demo](https://pragyapanda.github.io/transit-pay-prototype/) |
+
+### Open source tools
 
 | Repo | What it is |
 |---|---|
 | [client-ops](https://github.com/pragyapanda/client-ops) | Claude Code plugin: meeting transcripts to tickets, weekly client updates, UAT reports where every PASS needs evidence |
+| [prototype-first-kit](https://github.com/pragyapanda/prototype-first-kit) | Template repo: problem statement to clickable prototype and user test script in one afternoon |
+| [llm-feature-evals](https://github.com/pragyapanda/llm-feature-evals) | Eval suite that gates an LLM feature in CI on quality, cost and latency |
 
 ### How I work
 
