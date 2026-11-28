@@ -1,20 +1,18 @@
 ### Hi, I'm Pragya
 
-Product manager working on AI and fintech products. I prototype before I write specs: a clickable thing in front of users in week one beats a 20 page PRD nobody reads.
+Product manager who ships AI and fintech products from discovery to live. I prototype before I write specs: a clickable thing in front of users in week one beats a 20 page PRD nobody reads.
 
-### What I've worked on
+**Portfolio and case studies:** [pragya-panda.pages.dev](https://pragya-panda.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/pragya-panda)
 
-Client products I've led or shaped as PM. The code is private, so these are descriptions only.
+### Case studies
 
-| Domain | What it does | My role |
-|---|---|---|
-| Fintech | Mobile web app for earned wage access: workers take a single fee advance on pay they've already earned, repaid on payday. ID and liveness checks, salary account linking, admin console | <!-- TODO confirm --> Product brief, PRD, clickable prototype |
-| Trade credit | Multitenant B2B credit risk platform: debtor onboarding, rules based credit limits, staged approvals with multi level sign off | <!-- TODO confirm --> PM |
-| Real estate AI | AI assistant for private landlords: triages tenant messages, tracks maintenance, answers from lease contracts, WhatsApp channel | <!-- TODO confirm --> PM |
-| Fraud investigation | Case management for financial fraud investigators: phased cases, action log, AI generated reflection questions, report generation | <!-- TODO confirm --> PM |
-| Insurtech | Mobile app pairing Bluetooth trackers with high value assets for theft alerts, stolen item reports and ownership transfer | <!-- TODO confirm --> PM |
-| Small business finance | One week paid pilot: financial projections builder plus an AI advisor that answers from a curated document library | <!-- TODO confirm --> PM |
-| AI search visibility | Discovery sprint measuring whether AI assistants recommend a retail brand, why, and the revenue at stake. Ran test prompts across several AI engines and built a scoring model | Ran the discovery, wrote the research and scoring scripts |
+| Story | Domain |
+|---|---|
+| [Earning autonomy for AI agents](https://pragya-panda.pages.dev/work/agent-autonomy/) | AI agents, property management |
+| [From discovery to live in 7 months](https://pragya-panda.pages.dev/work/credit-risk-platform/) | B2B credit risk, fintech |
+| [Cutting engineer onboarding time by 55%](https://pragya-panda.pages.dev/work/code-journey/) | Developer experience |
+| [Launching a payment app and gateway in the US](https://pragya-panda.pages.dev/work/us-payments/) | Transit payments |
+| [Building MoodFill on my own](https://pragya-panda.pages.dev/work/moodfill/) | Side project, live at moodfill.com |
 
 ### Open source
 
