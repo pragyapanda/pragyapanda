@@ -16,13 +16,14 @@ Product manager who ships AI and fintech products from discovery to live. I prot
 
 ### Prototypes you can click
 
-Concept prototypes with invented data. Most are rebuilt from products I led (the originals are private); the pizza checkout is a new concept.
+Concept prototypes with invented data. Most are rebuilt from products I led (the originals are private); the pizza checkout and the ordering agent are new concepts.
 
 | Prototype | What to try | Live |
 |---|---|---|
 | [agent-autonomy-prototype](https://github.com/pragyapanda/agent-autonomy-prototype) | AI agents earn autonomy per workflow on their track record. Approve a draft, promote a workflow, report a mistake and watch it drop a level | [demo](https://pragyapanda.github.io/agent-autonomy-prototype/) |
 | [credit-decision-prototype](https://github.com/pragyapanda/credit-decision-prototype) | Explainable credit limits: every rule shows its effect, big limits need a second approver | [demo](https://pragyapanda.github.io/credit-decision-prototype/) |
 | [onboarding-journey-prototype](https://github.com/pragyapanda/onboarding-journey-prototype) | Guided codebase onboarding for new engineers, and where they get stuck for the team lead | [demo](https://pragyapanda.github.io/onboarding-journey-prototype/) |
+| [order-agent-prototype](https://github.com/pragyapanda/order-agent-prototype) | An "order my usual" agent that asks before paying, keeps to a spending limit and flags price rises, with an eval suite that blocks a looser v1 from shipping | [demo](https://pragyapanda.github.io/order-agent-prototype/) |
 | [pizza-checkout-prototype](https://github.com/pragyapanda/pizza-checkout-prototype) | Two pizza checkouts and a simulated A/B test: conversion, basket drop out, AOV and payment success, with guardrails and a sample size fixed up front | [demo](https://pragyapanda.github.io/pizza-checkout-prototype/) |
 | [transit-pay-prototype](https://github.com/pragyapanda/transit-pay-prototype) | Rider app with fare capping and payment recovery, plus the agency's gateway console | [demo](https://pragyapanda.github.io/transit-pay-prototype/) |
 
